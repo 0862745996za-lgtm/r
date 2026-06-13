@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>สำหรับเธอ 💕</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: sans-serif;
+      background-color: #fff0f5;
+    }
+    #letter {
+      display: none;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<h2>🔐 ใส่รหัสก่อนเปิดจดหมาย</h2>
+
+<input type="password" id="pass" placeholder="ใส่รหัสที่นี่">
+<br><br>
+<button onclick="checkPass()">เปิดจดหมาย 💌</button>
+
+<div id="letter">
+  <h2>ถึงเธอคนพิเศษ 💕</h2>
+  <p>
+    ขอบคุณที่อยู่ข้างกันนะ  
+    เรารักเธอมาก ๆ เลย ❤️  
+  </p>
+</div>
+
+<script>
+function checkPass() {
+  var password = document.getElementById("pass").value;
+
+  if(password === "21/01/2026") { // 👈 เปลี่ยนรหัสตรงนี้
+    document.getElementById("letter").style.display = "block";
+  } else {
+    alert("รหัสไม่ถูกนะ 😝");
+  }
+}
+</script>
+
+</body>
+</html>
